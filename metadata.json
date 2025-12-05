@@ -1,0 +1,7 @@
+{
+  "name": " letspaygh Core  mobile app",
+  "description": "A modern digital wallet application for Ghanaians, enabling seamless person-to-person payments, bill splitting, and merchant services. This app provides a user-friendly interface for managing funds, viewing transaction history, and discovering local merchants.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
